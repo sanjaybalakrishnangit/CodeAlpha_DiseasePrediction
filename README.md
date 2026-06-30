@@ -126,9 +126,9 @@ The notebook will:
 
 ## 📈 Results
 
-The project compares multiple machine learning algorithms for heart disease prediction.
+The project compares Logistic Regression, Decision Tree, and Random Forest classifiers.
 
-The trained models are evaluated using different performance metrics, and the best-performing model is saved for future predictions.
+Among these models, the classifier with the highest accuracy was selected as the final model and saved for future predictions using Joblib..
 
 ---
 
@@ -175,3 +175,43 @@ MNM Jain Engineering College
 GitHub: https://github.com/sanjaybalakrishnangit
 
 LinkedIn: https://www.linkedin.com/in/sanjay-b-285879336/
+
+---
+
+## 📸 Project Outputs
+
+### Heart Disease Distribution
+
+![Heart Disease Distribution](images/Heart%20Disease%20Distribution.png)
+
+### Age Distribution
+
+![Age Distribution](images/Age%20Distribution.png)
+
+### Gender Distribution
+
+![Gender Distribution](images/Gender%20Distribution.png)
+
+### Chest Pain Type Distribution
+
+![Chest Pain Type](images/Chest%20Pain%20Type.png)
+
+### Cholesterol Distribution
+
+![Cholesterol Distribution](images/Cholesterol%20Distribution.png)
+
+### Correlation Matrix
+
+![Correlation Matrix](images/Correlation%20Matrix.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](images/Confusion%20Matrix.png)
+
+### Model Accuracy Comparison
+
+![Model Accuracy Comparison](images/Model%20Accuracy%20Comparison.png)
+
+### ROC Curve
+
+![ROC Curve](images/ROC%20Curve.png)
